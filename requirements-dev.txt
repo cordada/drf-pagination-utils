@@ -4,7 +4,9 @@
 #
 #    pip-compile --allow-unsafe --strip-extras requirements-dev.in
 #
-black==25.11.0
+ast-serialize==0.13.1
+    # via mypy
+black==25.12.0
     # via -r requirements-dev.in
 bleach==6.0.0
     # via readme-renderer
@@ -20,7 +22,7 @@ click==8.0.1
     # via
     #   black
     #   pip-tools
-coverage==7.10.7
+coverage==7.16.2
     # via -r requirements-dev.in
 cryptography==44.0.1
     # via secretstorage
@@ -38,7 +40,7 @@ idna==3.15
     # via requests
 importlib-metadata==8.6.1
     # via keyring
-isort==6.1.0
+isort==9.0.2
     # via -r requirements-dev.in
 jaraco-classes==3.2.3
     # via keyring
@@ -50,7 +52,7 @@ junit-xml==1.9
     # via flake8-formatter-junit-xml
 keyring==23.13.1
     # via twine
-librt==0.11.0
+librt==0.17.0
     # via mypy
 lxml==6.1.0
     # via unittest-xml-reporting
@@ -62,18 +64,20 @@ mdurl==0.1.2
     # via markdown-it-py
 more-itertools==9.1.0
     # via jaraco-classes
-mypy==1.19.1
+mypy==2.4.1
     # via -r requirements-dev.in
-mypy-extensions==1.0.0
+mypy-extensions==1.2.0
     # via
     #   black
+    #   isort
+    #   librt
     #   mypy
-packaging==24.2
+packaging==26.4
     # via
     #   black
     #   build
     #   twine
-pathspec==0.9.0
+pathspec==1.1.1
     # via
     #   black
     #   mypy
@@ -108,7 +112,7 @@ requests-toolbelt==1.0.0
     # via twine
 rfc3986==2.0.0
     # via twine
-rich==13.3.2
+rich==15.0.0
     # via twine
 secretstorage==3.3.3
     # via keyring
@@ -122,14 +126,14 @@ tomli==2.2.1
     #   build
     #   mypy
     #   pip-tools
-twine==6.2.0
+twine==7.0.0
     # via -r requirements-dev.in
 typing-extensions==4.15.0
     # via
     #   -c requirements.txt
     #   black
     #   mypy
-unittest-xml-reporting==3.2.0
+unittest-xml-reporting==4.0.0
     # via -r requirements-dev.in
 urllib3==2.6.3
     # via
