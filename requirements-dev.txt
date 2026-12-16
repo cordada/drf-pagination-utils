@@ -6,7 +6,7 @@
 #
 ast-serialize==0.13.1
     # via mypy
-black==25.12.0
+black==26.10.1
     # via -r requirements-dev.in
 bleach==6.0.0
     # via readme-renderer
