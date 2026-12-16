@@ -10,7 +10,7 @@ bleach==6.0.0
     # via readme-renderer
 build==1.2.2.post1
     # via pip-tools
-certifi==2024.7.4
+certifi==2026.11.20
     # via requests
 cffi==1.15.1
     # via cryptography
